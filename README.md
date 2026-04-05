@@ -2,7 +2,7 @@
 
 A modern, responsive personal finance dashboard built as a frontend development showcase. Equinox transforms financial data into intuitive visualizations and clean, interactive interfaces — demonstrating component architecture, state management, and polished UI/UX design.
 
-> **Live Demo**: _[https://equinox-ui.vercel.app/]_  
+> **Live Demo**: _https://equinox-ui.vercel.app/_  
 > **Repository**: [github.com/MAKINEEDI05/equinox](https://github.com/MAKINEEDI05/equinox)
 
 ---
